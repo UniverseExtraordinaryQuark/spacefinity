@@ -4,6 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Spacefinity — Multi-Discipline Learning Platform</title>
+<meta name="description" content="Spacefinity is a multi-discipline learning platform by VersX offering classes, seminars, workshops, conferences, exhibitions, and training — from NLP and mindset to AI, business, and life.">
+<link rel="canonical" href="https://spacefinity.versx.tech/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spacefinity">
+<meta property="og:url" content="https://spacefinity.versx.tech/">
+<meta property="og:title" content="Spacefinity — Multi-Discipline Learning Platform">
+<meta property="og:description" content="Spacefinity is a multi-discipline learning platform by VersX offering classes, seminars, workshops, conferences, exhibitions, and training — from NLP and mindset to AI, business, and life.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Spacefinity — Multi-Discipline Learning Platform">
+<meta name="twitter:description" content="Spacefinity is a multi-discipline learning platform by VersX offering classes, seminars, workshops, conferences, exhibitions, and training — from NLP and mindset to AI, business, and life.">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Orbitron:wght@400;600;800;900&family=Raleway:ital,wght@0,300;0,400;0,600;0,700;1,300&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -22,7 +32,8 @@
 
   * { margin:0; padding:0; box-sizing:border-box; }
   html { scroll-behavior:smooth; }
-  body { background:var(--space);color:var(--white);font-family:'Raleway',sans-serif;overflow-x:hidden;cursor:none; }
+  body { background:var(--space);color:var(--white);font-family:'Raleway',sans-serif;overflow-x:hidden; }
+  body.custom-cursor, body.custom-cursor a, body.custom-cursor .tile { cursor:none; }
 
   #cur { width:10px;height:10px;border-radius:50%;background:var(--cyan);position:fixed;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);box-shadow:0 0 10px var(--cyan),0 0 20px var(--cyan);transition:transform 0.1s; }
   #cur2 { width:32px;height:32px;border-radius:50%;border:1px solid rgba(0,245,255,0.35);position:fixed;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width 0.2s,height 0.2s; }
@@ -52,9 +63,10 @@
   }
   .logo span { -webkit-text-fill-color:var(--ancient);color:var(--ancient); }
   .nav-right { display:flex;align-items:center;gap:20px; }
-  .nav-link { font-family:'Orbitron',sans-serif;font-size:0.52rem;letter-spacing:0.2em;color:rgba(255,255,255,0.35);text-decoration:none;transition:color 0.3s;cursor:none; }
+  .nav-link { font-family:'Orbitron',sans-serif;font-size:0.66rem;letter-spacing:0.2em;color:rgba(232,238,255,0.78);text-decoration:none;transition:color 0.3s; }
+  .nav-link:focus-visible, .nav-btn:focus-visible, a:focus-visible { outline:2px solid var(--cyan);outline-offset:3px; }
   .nav-link:hover { color:var(--cyan); }
-  .nav-btn { padding:7px 20px;border:1px solid var(--cyan);color:var(--cyan);font-family:'Orbitron',sans-serif;font-size:0.52rem;letter-spacing:0.2em;text-decoration:none;transition:all 0.3s;cursor:none; }
+  .nav-btn { padding:8px 20px;border:1px solid var(--cyan);color:var(--cyan);font-family:'Orbitron',sans-serif;font-size:0.64rem;letter-spacing:0.2em;text-decoration:none;transition:all 0.3s; }
   .nav-btn:hover { background:var(--cyan);color:var(--space);box-shadow:0 0 20px var(--cyan); }
 
   /* HERO */
@@ -66,7 +78,7 @@
   }
   .hero-eyebrow {
     font-family:'Orbitron',sans-serif;font-size:clamp(0.42rem,1vw,0.6rem);
-    letter-spacing:0.6em;color:var(--ancient);
+    letter-spacing:0.6em;color:rgba(214,184,96,0.95);
     border:1px solid rgba(201,168,76,0.25);padding:5px 20px;
     margin-bottom:36px;
     animation:fadeUp 0.8s ease forwards;opacity:0;
@@ -81,7 +93,7 @@
   .t2 { display:block;background:linear-gradient(135deg,var(--cyan),var(--violet),var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;filter:drop-shadow(0 0 40px rgba(0,245,255,0.25)); }
   .hero-domain {
     font-family:'Orbitron',sans-serif;font-size:clamp(0.5rem,1.2vw,0.75rem);
-    letter-spacing:0.3em;color:rgba(0,245,255,0.35);
+    letter-spacing:0.3em;color:rgba(0,245,255,0.75);
     margin-bottom:24px;
     animation:fadeUp 0.8s 0.3s ease forwards;opacity:0;
   }
@@ -93,7 +105,7 @@
   }
   .hero-sub {
     font-family:'Orbitron',sans-serif;font-size:clamp(0.38rem,0.9vw,0.55rem);
-    letter-spacing:0.35em;color:rgba(255,255,255,0.2);
+    letter-spacing:0.35em;color:rgba(232,238,255,0.68);
     margin-bottom:52px;
     animation:fadeUp 0.8s 0.5s ease forwards;opacity:0;
   }
@@ -104,15 +116,15 @@
   .btn-primary {
     padding:15px 44px;background:linear-gradient(135deg,var(--cyan),var(--violet));
     color:white;font-family:'Orbitron',sans-serif;font-size:0.68rem;font-weight:700;
-    letter-spacing:0.2em;text-decoration:none;transition:all 0.3s;cursor:none;
+    letter-spacing:0.2em;text-decoration:none;transition:all 0.3s;
     box-shadow:0 0 40px rgba(0,245,255,0.12);position:relative;overflow:hidden;
   }
   .btn-primary:hover { box-shadow:0 0 60px rgba(0,245,255,0.3);transform:translateY(-2px); }
-  .btn-ghost { padding:15px 44px;border:1px solid rgba(255,255,255,0.15);color:rgba(255,255,255,0.5);font-family:'Orbitron',sans-serif;font-size:0.68rem;letter-spacing:0.2em;text-decoration:none;transition:all 0.3s;cursor:none; }
+  .btn-ghost { padding:15px 44px;border:1px solid rgba(255,255,255,0.35);color:rgba(232,238,255,0.85);font-family:'Orbitron',sans-serif;font-size:0.68rem;letter-spacing:0.2em;text-decoration:none;transition:all 0.3s; }
   .btn-ghost:hover { border-color:var(--ancient);color:var(--ancient); }
 
   .scroll-hint { position:absolute;bottom:28px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;animation:fadeUp 1s 1s ease forwards;opacity:0; }
-  .scroll-hint span { font-family:'Orbitron',sans-serif;font-size:0.42rem;letter-spacing:0.3em;color:rgba(255,255,255,0.2); }
+  .scroll-hint span { font-family:'Orbitron',sans-serif;font-size:0.52rem;letter-spacing:0.3em;color:rgba(232,238,255,0.65); }
   .scroll-line { width:1px;height:44px;background:linear-gradient(to bottom,var(--cyan),transparent);animation:sp 2s ease-in-out infinite; }
   @keyframes sp { 0%,100%{opacity:0.3;transform:scaleY(0.5)} 50%{opacity:1;transform:scaleY(1)} }
 
@@ -122,10 +134,10 @@
     position:relative;z-index:1;
   }
   .platform-header { text-align:center;margin-bottom:60px; }
-  .sec-label { font-family:'Orbitron',sans-serif;font-size:0.52rem;letter-spacing:0.5em;color:var(--cyan);opacity:0.6;margin-bottom:12px; }
+  .sec-label { font-family:'Orbitron',sans-serif;font-size:0.6rem;letter-spacing:0.5em;color:var(--cyan);opacity:0.85;margin-bottom:12px; }
   .sec-title { font-family:'Cinzel Decorative',serif;font-size:clamp(1.4rem,3.5vw,2.5rem);font-weight:700;line-height:1.2;margin-bottom:10px; }
   .sec-title .acc { background:linear-gradient(135deg,var(--gold),var(--magenta));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text; }
-  .sec-sub { font-size:0.85rem;font-weight:300;color:rgba(232,238,255,0.4);line-height:1.8;max-width:600px;margin:0 auto; }
+  .sec-sub { font-size:0.85rem;font-weight:300;color:rgba(232,238,255,0.68);line-height:1.8;max-width:600px;margin:0 auto; }
 
   /* Grid layout - featured + regular */
   .grid-wrap {
@@ -144,14 +156,13 @@
     transition:all 0.4s;
     text-decoration:none;
     display:flex;flex-direction:column;
-    cursor:none;
   }
   .tile:hover { transform:translateY(-5px); }
   .tile.featured { grid-column:span 2; }
   .tile.active { border-color:rgba(var(--tile-r),var(--tile-g),var(--tile-b),0.25); }
   .tile.active:hover { border-color:rgba(var(--tile-r),var(--tile-g),var(--tile-b),0.5);background:rgba(var(--tile-r),var(--tile-g),var(--tile-b),0.05); }
-  .tile.inactive { opacity:0.55; }
-  .tile.inactive:hover { opacity:0.75;transform:translateY(-3px); }
+  .tile.inactive { opacity:0.8; }
+  .tile.inactive:hover { opacity:1;transform:translateY(-3px); }
 
   .tile-bar { position:absolute;top:0;left:0;right:0;height:2px; }
   .tile-status {
@@ -160,21 +171,22 @@
     padding:3px 10px;
   }
   .status-active { color:var(--green);border:1px solid rgba(0,255,157,0.3); }
-  .status-soon { color:rgba(255,255,255,0.25);border:1px solid rgba(255,255,255,0.1); }
+  .status-soon { color:rgba(232,238,255,0.7);border:1px solid rgba(255,255,255,0.22); }
+  .status-opening { color:var(--gold);border:1px solid rgba(255,215,0,0.45);background:rgba(255,215,0,0.06); }
 
   .tile-icon { font-size:2.2rem;margin-bottom:16px;line-height:1; }
   .tile.featured .tile-icon { font-size:3rem; }
-  .tile-sub { font-family:'Orbitron',sans-serif;font-size:0.45rem;letter-spacing:0.3em;margin-bottom:10px; }
+  .tile-sub { font-family:'Orbitron',sans-serif;font-size:0.52rem;letter-spacing:0.3em;margin-bottom:10px; }
   .tile-title { font-family:'Cinzel Decorative',serif;font-size:clamp(1rem,2vw,1.35rem);font-weight:700;color:var(--white);line-height:1.25;margin-bottom:10px; }
   .tile.featured .tile-title { font-size:clamp(1.2rem,2.5vw,1.8rem); }
-  .tile-desc { font-size:0.75rem;font-weight:300;color:rgba(232,238,255,0.45);line-height:1.7;flex:1; }
+  .tile-desc { font-size:0.78rem;font-weight:300;color:rgba(232,238,255,0.72);line-height:1.7;flex:1; }
   .tile.featured .tile-desc { font-size:0.82rem; }
-  .tile-footer { margin-top:20px;display:flex;align-items:center;justify-content:space-between; }
-  .tile-count { font-family:'Orbitron',sans-serif;font-size:0.45rem;letter-spacing:0.15em;color:rgba(255,255,255,0.2); }
-  .tile-arrow { font-family:'Orbitron',sans-serif;font-size:0.5rem;letter-spacing:0.15em;transition:transform 0.3s; }
+  .tile-footer { margin-top:20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap; }
+  .tile-count { font-family:'Orbitron',sans-serif;font-size:0.5rem;letter-spacing:0.15em;color:rgba(232,238,255,0.62); }
+  .tile-arrow { font-family:'Orbitron',sans-serif;font-size:0.55rem;letter-spacing:0.15em;transition:transform 0.3s;white-space:nowrap; }
   .tile:hover .tile-arrow { transform:translateX(4px); }
   .tile.active .tile-arrow { color:var(--cyan); }
-  .tile.inactive .tile-arrow { color:rgba(255,255,255,0.2); }
+  .tile.inactive .tile-arrow { color:rgba(0,245,255,0.75); }
 
   /* Divider */
   .div { display:flex;align-items:center;justify-content:center;padding:0 48px;position:relative;z-index:1; }
@@ -189,13 +201,13 @@
     border-bottom:1px solid rgba(255,255,255,0.03);
   }
   .brand-inner { max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center; }
-  .brand-text .brand-label { font-family:'Orbitron',sans-serif;font-size:0.52rem;letter-spacing:0.4em;color:var(--cyan);opacity:0.6;margin-bottom:12px; }
+  .brand-text .brand-label { font-family:'Orbitron',sans-serif;font-size:0.6rem;letter-spacing:0.4em;color:var(--cyan);opacity:0.85;margin-bottom:12px; }
   .brand-text .brand-title { font-family:'Cinzel Decorative',serif;font-size:clamp(1.2rem,2.5vw,1.8rem);font-weight:700;color:var(--ancient);margin-bottom:12px;line-height:1.3; }
-  .brand-text .brand-desc { font-size:0.82rem;font-weight:300;color:rgba(232,238,255,0.45);line-height:1.9; }
+  .brand-text .brand-desc { font-size:0.82rem;font-weight:300;color:rgba(232,238,255,0.72);line-height:1.9; }
   .brand-badges { display:flex;flex-direction:column;gap:10px; }
   .brand-badge { display:flex;align-items:center;gap:12px;padding:12px 16px;border:1px solid rgba(255,255,255,0.05);background:rgba(255,255,255,0.02); }
   .badge-dot { width:6px;height:6px;border-radius:50%;flex-shrink:0; }
-  .badge-text { font-size:0.75rem;font-weight:300;color:rgba(232,238,255,0.5); }
+  .badge-text { font-size:0.75rem;font-weight:300;color:rgba(232,238,255,0.72); }
   .badge-text strong { color:rgba(232,238,255,0.8);font-weight:600; }
 
   /* FOOTER */
@@ -204,10 +216,10 @@
     display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;
     position:relative;z-index:1;
   }
-  .footer-logo { font-family:'Orbitron',sans-serif;font-size:0.7rem;font-weight:900;letter-spacing:0.35em;color:rgba(0,245,255,0.25); }
-  .footer-text { font-size:0.7rem;color:rgba(255,255,255,0.15);font-weight:300; }
-  .footer-links { display:flex;gap:20px; }
-  .footer-link { font-family:'Orbitron',sans-serif;font-size:0.45rem;letter-spacing:0.15em;color:rgba(255,255,255,0.18);text-decoration:none;transition:color 0.3s;cursor:none; }
+  .footer-logo { font-family:'Orbitron',sans-serif;font-size:0.7rem;font-weight:900;letter-spacing:0.35em;color:rgba(0,245,255,0.7); }
+  .footer-text { font-size:0.7rem;color:rgba(232,238,255,0.6);font-weight:300; }
+  .footer-links { display:flex;gap:20px;flex-wrap:wrap;justify-content:center; }
+  .footer-link { font-family:'Orbitron',sans-serif;font-size:0.55rem;letter-spacing:0.15em;color:rgba(232,238,255,0.68);text-decoration:none;transition:color 0.3s; }
   .footer-link:hover { color:var(--cyan); }
 
   /* Reveal */
@@ -229,7 +241,22 @@
     .grid-wrap { grid-template-columns:1fr; }
     .tile.featured { grid-column:span 1; }
   }
+
+  /* Fallbacks: keep content visible if JS is disabled or the visitor prefers reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration:0.001s !important; animation-delay:0s !important; transition-duration:0.001s !important; }
+    .reveal { opacity:1 !important; transform:none !important; }
+    .hero-eyebrow,.hero-title,.hero-domain,.hero-tagline,.hero-sub,.hero-cta,.scroll-hint { opacity:1 !important; }
+    html { scroll-behavior:auto; }
+  }
 </style>
+<noscript>
+<style>
+  .reveal { opacity:1 !important; transform:none !important; }
+  .hero-eyebrow,.hero-title,.hero-domain,.hero-tagline,.hero-sub,.hero-cta,.scroll-hint { opacity:1 !important; animation:none !important; }
+  #cur, #cur2 { display:none !important; }
+</style>
+</noscript>
 </head>
 <body>
 
@@ -247,7 +274,7 @@
     <a href="#platform" class="nav-link">PLATFORM</a>
     <a href="#about" class="nav-link">ABOUT</a>
     <a href="https://versx.tech" class="nav-link">VERSX</a>
-    <a href="https://spacefinity.versx.tech/nlp" class="nav-btn">START LEARNING</a>
+    <a href="#platform" class="nav-btn">START LEARNING</a>
   </div>
 </nav>
 
@@ -263,7 +290,7 @@
   <div class="hero-sub">CLASSES · SEMINARS · WORKSHOPS · CONFERENCES · EXHIBITIONS · TRAINING</div>
   <div class="hero-cta">
     <a href="#platform" class="btn-primary">✦ EXPLORE PLATFORM</a>
-    <a href="https://spacefinity.versx.tech/nlp" class="btn-ghost">NLP CLASSES →</a>
+    <a href="#contact" class="btn-ghost" data-interest>REGISTER INTEREST →</a>
   </div>
   <div class="scroll-hint">
     <span>SCROLL</span>
@@ -278,134 +305,126 @@
   <div class="platform-header">
     <div class="sec-label">◆ THE SPACEFINITY ECOSYSTEM</div>
     <h2 class="sec-title">One Platform. <span class="acc">Many Worlds.</span></h2>
-    <p class="sec-sub">Every subdomain is a gateway to a different world of knowledge — guided by carefully selected instructors and field experts.</p>
+    <p class="sec-sub">Every program is a gateway to a different world of knowledge — guided by carefully selected instructors and field experts.</p>
   </div>
 
   <div class="grid-wrap">
 
-    <!-- NLP — FEATURED & ACTIVE -->
-    <a href="https://spacefinity.versx.tech/nlp" class="tile featured active" style="--tile-r:0;--tile-g:245;--tile-b:255;">
+    <!-- NLP — FEATURED · OPENING SOON -->
+    <a href="#contact" class="tile featured active" data-interest style="--tile-r:0;--tile-g:245;--tile-b:255;">
       <div class="tile-bar" style="background:linear-gradient(90deg,var(--cyan),var(--violet))"></div>
-      <div class="tile-status status-active">● LIVE</div>
+      <div class="tile-status status-opening">◆ OPENING SOON</div>
       <div class="tile-icon">🧠</div>
-      <div class="tile-sub" style="color:var(--cyan);">NLP.SPACEFINITY.SPACE</div>
+      <div class="tile-sub" style="color:var(--cyan);">SPACEFINITY · NLP</div>
       <div class="tile-title">NLP & Mindset</div>
-      <div class="tile-desc">Neuro-Linguistic Programming for Leadership, Public Speaking, Selling, Negotiation, Parenting, Anxiety Management, and NLP Master. Led by a certified NLP Master Practitioner.</div>
+      <div class="tile-desc">Neuro-Linguistic Programming for Leadership, Public Speaking, Selling, Negotiation, Parenting, Anxiety Management, and NLP Master. Led by Ratih D. Suciani, a certified NLP Master Practitioner &amp; NLP Trainer.</div>
       <div class="tile-footer">
-        <div class="tile-count">9 CLASSES · 2 OPEN NOW</div>
-        <div class="tile-arrow" style="color:var(--cyan);">ENTER →</div>
+        <div class="tile-count">LEADERSHIP · PUBLIC SPEAKING · NEGOTIATION · MORE</div>
+        <div class="tile-arrow" style="color:var(--cyan);">REGISTER INTEREST →</div>
       </div>
     </a>
 
     <!-- EXPERT -->
-    <a href="https://spacefinity.versx.tech/expert" class="tile inactive" style="--tile-r:201;--tile-g:168;--tile-b:76;">
+    <a href="#contact" class="tile inactive" data-interest style="--tile-r:201;--tile-g:168;--tile-b:76;">
       <div class="tile-bar" style="background:linear-gradient(90deg,rgba(201,168,76,0.5),rgba(255,107,53,0.5))"></div>
-      <div class="tile-status status-soon">COMING SOON</div>
       <div class="tile-icon">🏆</div>
-      <div class="tile-sub" style="color:var(--ancient);">EXPERT.SPACEFINITY.SPACE</div>
+      <div class="tile-sub" style="color:var(--ancient);">SPACEFINITY · EXPERT CLASSES</div>
       <div class="tile-title">Expert Classes</div>
       <div class="tile-desc">Collaborative classes with experts across fields — business, finance, law, culinary arts, and much more.</div>
       <div class="tile-footer">
         <div class="tile-count">OPEN COLLABORATION</div>
-        <div class="tile-arrow">SOON →</div>
+        <div class="tile-arrow">REGISTER INTEREST →</div>
       </div>
     </a>
 
     <!-- AI & TECH -->
-    <a href="https://spacefinity.versx.tech/ai" class="tile inactive">
+    <a href="#contact" class="tile inactive" data-interest>
       <div class="tile-bar" style="background:linear-gradient(90deg,rgba(0,255,157,0.5),rgba(0,245,255,0.5))"></div>
-      <div class="tile-status status-soon">COMING SOON</div>
       <div class="tile-icon">🤖</div>
-      <div class="tile-sub" style="color:var(--green);">AI.SPACEFINITY.SPACE</div>
+      <div class="tile-sub" style="color:var(--green);">SPACEFINITY · AI &amp; TECH</div>
       <div class="tile-title">AI & Technology</div>
       <div class="tile-desc">AI Literacy, prompt engineering, and future-ready tech tools that anyone can master — starting today.</div>
       <div class="tile-footer">
-        <div class="tile-count">COMING SOON</div>
-        <div class="tile-arrow">SOON →</div>
+        <div class="tile-count">AI LITERACY · PROMPTING · TOOLS</div>
+        <div class="tile-arrow">REGISTER INTEREST →</div>
       </div>
     </a>
 
     <!-- SKILLS & TRAINING -->
-    <a href="https://spacefinity.versx.tech/skills" class="tile inactive">
+    <a href="#contact" class="tile inactive" data-interest>
       <div class="tile-bar" style="background:linear-gradient(90deg,rgba(255,107,53,0.5),rgba(255,215,0,0.5))"></div>
-      <div class="tile-status status-soon">COMING SOON</div>
       <div class="tile-icon">⚡</div>
-      <div class="tile-sub" style="color:var(--orange);">SKILLS.SPACEFINITY.SPACE</div>
+      <div class="tile-sub" style="color:var(--orange);">SPACEFINITY · SKILLS</div>
       <div class="tile-title">Skills & Training</div>
       <div class="tile-desc">Competency-based practical training — from soft skills to hard skills you can apply immediately in the real world.</div>
       <div class="tile-footer">
-        <div class="tile-count">COMING SOON</div>
-        <div class="tile-arrow">SOON →</div>
+        <div class="tile-count">SOFT SKILLS · HARD SKILLS</div>
+        <div class="tile-arrow">REGISTER INTEREST →</div>
       </div>
     </a>
 
     <!-- CONSULT -->
-    <a href="https://spacefinity.versx.tech/consult" class="tile inactive">
+    <a href="#contact" class="tile inactive" data-interest>
       <div class="tile-bar" style="background:linear-gradient(90deg,rgba(191,0,255,0.5),rgba(255,0,170,0.5))"></div>
-      <div class="tile-status status-soon">COMING SOON</div>
       <div class="tile-icon">💡</div>
-      <div class="tile-sub" style="color:var(--violet);">CONSULT.SPACEFINITY.SPACE</div>
+      <div class="tile-sub" style="color:var(--violet);">SPACEFINITY · CONSULTATION</div>
       <div class="tile-title">Consultation</div>
       <div class="tile-desc">Personal consultation sessions with instructors and experts. Specific solutions for your specific challenges.</div>
       <div class="tile-footer">
-        <div class="tile-count">COMING SOON</div>
-        <div class="tile-arrow">SOON →</div>
+        <div class="tile-count">PERSONAL · EXPERT SESSIONS</div>
+        <div class="tile-arrow">REGISTER INTEREST →</div>
       </div>
     </a>
 
     <!-- JOURNEY — FEATURED -->
-    <a href="https://spacefinity.versx.tech/journey" class="tile featured inactive">
+    <a href="#contact" class="tile featured inactive" data-interest>
       <div class="tile-bar" style="background:linear-gradient(90deg,rgba(0,212,170,0.5),rgba(0,245,255,0.3),rgba(201,168,76,0.5))"></div>
-      <div class="tile-status status-soon">COMING SOON</div>
       <div class="tile-icon">🌍</div>
-      <div class="tile-sub" style="color:var(--teal);">JOURNEY.SPACEFINITY.SPACE</div>
+      <div class="tile-sub" style="color:var(--teal);">SPACEFINITY · JOURNEY</div>
       <div class="tile-title">Spacefinity Journey</div>
       <div class="tile-desc">Journeys that transform — Edu Tours, Healing Tours, Spiritual Tours, and other transformative travel experiences. Learn while exploring the world, locally and internationally.</div>
       <div class="tile-footer">
         <div class="tile-count">EDU · HEALING · SPIRITUAL · ADVENTURE</div>
-        <div class="tile-arrow" style="color:var(--teal);">SOON →</div>
+        <div class="tile-arrow" style="color:var(--teal);">REGISTER INTEREST →</div>
       </div>
     </a>
 
     <!-- UNIVERSE PROGRAM -->
-    <a href="https://spacefinity.versx.tech/universe" class="tile inactive">
+    <a href="#contact" class="tile inactive" data-interest>
       <div class="tile-bar" style="background:linear-gradient(90deg,rgba(255,215,0,0.6),rgba(201,168,76,0.4),rgba(255,215,0,0.6))"></div>
-      <div class="tile-status status-soon">COMING SOON</div>
       <div class="tile-icon">🌌</div>
-      <div class="tile-sub" style="color:var(--gold);">UNIVERSE.SPACEFINITY.SPACE</div>
+      <div class="tile-sub" style="color:var(--gold);">SPACEFINITY · UNIVERSE</div>
       <div class="tile-title">Universe Program</div>
       <div class="tile-desc">Spacefinity's premium flagship program — the most comprehensive and transformative learning experience we offer.</div>
       <div class="tile-footer">
         <div class="tile-count">FLAGSHIP PROGRAM</div>
-        <div class="tile-arrow" style="color:var(--gold);">SOON →</div>
+        <div class="tile-arrow" style="color:var(--gold);">REGISTER INTEREST →</div>
       </div>
     </a>
 
     <!-- EVENTS -->
-    <a href="https://spacefinity.versx.tech/event" class="tile inactive">
+    <a href="#contact" class="tile inactive" data-interest>
       <div class="tile-bar" style="background:linear-gradient(90deg,rgba(255,105,180,0.5),rgba(191,0,255,0.4))"></div>
-      <div class="tile-status status-soon">COMING SOON</div>
       <div class="tile-icon">🎪</div>
-      <div class="tile-sub" style="color:var(--pink);">EVENT.SPACEFINITY.SPACE</div>
+      <div class="tile-sub" style="color:var(--pink);">SPACEFINITY · EVENTS</div>
       <div class="tile-title">Events & Exhibitions</div>
       <div class="tile-desc">Large-scale conferences, conventions, educational exhibitions, seminars, and workshops that connect communities.</div>
       <div class="tile-footer">
         <div class="tile-count">CONFERENCES · EXHIBITIONS · WORKSHOPS</div>
-        <div class="tile-arrow">SOON →</div>
+        <div class="tile-arrow">REGISTER INTEREST →</div>
       </div>
     </a>
 
     <!-- CONFERENCE -->
-    <a href="https://spacefinity.versx.tech/conference" class="tile inactive">
+    <a href="#contact" class="tile inactive" data-interest>
       <div class="tile-bar" style="background:linear-gradient(90deg,rgba(255,107,53,0.4),rgba(255,0,170,0.4))"></div>
-      <div class="tile-status status-soon">COMING SOON</div>
       <div class="tile-icon">🎙️</div>
-      <div class="tile-sub" style="color:var(--orange);">CONFERENCE.SPACEFINITY.SPACE</div>
+      <div class="tile-sub" style="color:var(--orange);">SPACEFINITY · CONFERENCE</div>
       <div class="tile-title">Conference & Convention</div>
       <div class="tile-desc">A platform for organizing professional conferences, community conventions, and national or international gatherings.</div>
       <div class="tile-footer">
         <div class="tile-count">NATIONAL · INTERNATIONAL</div>
-        <div class="tile-arrow">SOON →</div>
+        <div class="tile-arrow">REGISTER INTEREST →</div>
       </div>
     </a>
 
@@ -425,7 +444,7 @@
     <div class="brand-badges">
       <div class="brand-badge">
         <div class="badge-dot" style="background:var(--cyan)"></div>
-        <div class="badge-text"><strong>Terdaftar Kelas 41</strong> — Merek resmi untuk penyelenggaraan pendidikan & pelatihan</div>
+        <div class="badge-text"><strong>Registered Trademark, Class 41</strong> — Official brand for education &amp; training services</div>
       </div>
       <div class="brand-badge">
         <div class="badge-dot" style="background:var(--ancient)"></div>
@@ -433,7 +452,7 @@
       </div>
       <div class="brand-badge">
         <div class="badge-dot" style="background:var(--violet)"></div>
-        <div class="badge-text"><strong>Multi-subdomain</strong> — NLP, Expert, AI, Journey, Universe, Events & more</div>
+        <div class="badge-text"><strong>Multi-program ecosystem</strong> — NLP, Expert, AI, Journey, Universe, Events &amp; more</div>
       </div>
       <div class="brand-badge">
         <div class="badge-dot" style="background:var(--green)"></div>
@@ -444,10 +463,10 @@
 </section>
 
 <!-- FOOTER -->
-<section style="position:relative;z-index:10;padding:80px 48px;text-align:center;border-top:1px solid rgba(0,245,255,0.08);">
-  <div style="font-family:'Orbitron',sans-serif;font-size:0.65rem;letter-spacing:0.3em;color:rgba(0,245,255,0.5);margin-bottom:16px;">HUBUNGI KAMI</div>
-  <div style="font-family:'Cinzel Decorative',serif;font-size:clamp(1.4rem,3vw,2rem);font-weight:700;background:linear-gradient(135deg,#00f5ff,#bf00ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:12px;">Ada Pertanyaan?</div>
-  <div style="font-size:0.95rem;color:rgba(255,255,255,0.5);margin-bottom:48px;">Kami siap membantu kamu memulai perjalanan transformasi</div>
+<section id="contact" style="position:relative;z-index:10;padding:80px 48px;text-align:center;border-top:1px solid rgba(0,245,255,0.08);">
+  <div style="font-family:'Orbitron',sans-serif;font-size:0.65rem;letter-spacing:0.3em;color:rgba(0,245,255,0.5);margin-bottom:16px;">CONTACT US</div>
+  <div style="font-family:'Cinzel Decorative',serif;font-size:clamp(1.4rem,3vw,2rem);font-weight:700;background:linear-gradient(135deg,#00f5ff,#bf00ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:12px;">Have a Question?</div>
+  <div style="font-size:0.95rem;color:rgba(255,255,255,0.5);margin-bottom:48px;">We are here to help you begin your transformation journey. Register your interest and we will let you know when programs open.</div>
   <div style="display:flex;gap:24px;justify-content:center;flex-wrap:wrap;">
     <a href="mailto:povmedia@versx.tech" style="display:flex;align-items:center;gap:12px;padding:16px 32px;border:1px solid rgba(0,245,255,0.25);border-radius:8px;text-decoration:none;background:rgba(0,245,255,0.05);">
       <span style="font-size:1.3rem;">📧</span>
@@ -456,11 +475,11 @@
         <div style="font-size:0.85rem;color:#e8eeff;">povmedia@versx.tech</div>
       </div>
     </a>
-    <a href="https://t.me/VersXhub" target="_blank" style="display:flex;align-items:center;gap:12px;padding:16px 32px;border:1px solid rgba(191,0,255,0.25);border-radius:8px;text-decoration:none;background:rgba(191,0,255,0.05);">
+    <a href="https://t.me/Versxbot" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:12px;padding:16px 32px;border:1px solid rgba(191,0,255,0.25);border-radius:8px;text-decoration:none;background:rgba(191,0,255,0.05);">
       <span style="font-size:1.3rem;">💬</span>
       <div style="text-align:left;">
         <div style="font-family:'Orbitron',sans-serif;font-size:0.55rem;letter-spacing:0.2em;color:rgba(191,0,255,0.6);margin-bottom:4px;">TELEGRAM</div>
-        <div style="font-size:0.85rem;color:#e8eeff;">@VersXhub</div>
+        <div style="font-size:0.85rem;color:#e8eeff;">@Versxbot</div>
       </div>
     </a>
   </div>
@@ -468,17 +487,29 @@
 
 <footer>
   <div class="footer-logo">SPACEFINITY</div>
-  <div class="footer-text">spacefinity.versx.tech · povmedia@versx.tech · Telegram: @VersXhub</div>
+  <div class="footer-text">spacefinity.versx.tech · povmedia@versx.tech · Telegram: @Versxbot</div>
   <div class="footer-links">
     <a href="https://versx.tech" class="footer-link">VERSX.TECH</a>
-    <a href="https://spacefinity.versx.tech/nlp" class="footer-link">NLP</a>
-    <a href="https://aetherium.versx.tech" class="footer-link">AETHERIUM</a>
+    <a href="#platform" class="footer-link">PROGRAMS</a>
+    <a href="https://versx.tech/aetherium" class="footer-link">AETHERIUM</a>
     <a href="mailto:povmedia@versx.tech" class="footer-link">CONTACT</a>
-    <a href="https://t.me/VersXhub" class="footer-link">TELEGRAM</a>
+    <a href="#contact" class="footer-link" data-interest>REGISTER INTEREST</a>
   </div>
 </footer>
 
 <script>
+  // =====================================================================
+  // VERSXBOT / REGISTER-INTEREST LINK — CHANGE THIS ONE LINE ONLY
+  // Every "Register interest" button/link (cards, hero, contact, footer)
+  // uses this URL (Spacefinity Tally form). Telegram contact: https://t.me/Versxbot
+  // =====================================================================
+  const INTEREST_URL = "https://tally.so/r/OQAdQk";
+  document.querySelectorAll('a[data-interest]').forEach(a => {
+    a.href = INTEREST_URL;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+  });
+
   // Stars
   const s=document.getElementById('stars');
   for(let i=0;i<200;i++){
@@ -498,6 +529,7 @@
   },4500);
 
   // Cursor
+  if (window.matchMedia('(pointer:fine)').matches) document.body.classList.add('custom-cursor');
   const cur=document.getElementById('cur'),cur2=document.getElementById('cur2');
   let mx=0,my=0,rx=0,ry=0;
   document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});
@@ -507,9 +539,13 @@
     el.addEventListener('mouseleave',()=>{cur.style.transform='translate(-50%,-50%) scale(1)';cur2.style.width='32px';cur2.style.height='32px';});
   });
 
-  // Reveal
-  const obs=new IntersectionObserver(e=>{e.forEach(el=>{if(el.isIntersecting)el.target.classList.add('visible');});},{threshold:0.08});
-  document.querySelectorAll('.reveal').forEach(r=>obs.observe(r));
+  // Reveal (with fallback: if IntersectionObserver is unavailable, show everything)
+  if ('IntersectionObserver' in window) {
+    const obs=new IntersectionObserver(e=>{e.forEach(el=>{if(el.isIntersecting)el.target.classList.add('visible');});},{threshold:0.08});
+    document.querySelectorAll('.reveal').forEach(r=>obs.observe(r));
+  } else {
+    document.querySelectorAll('.reveal').forEach(r=>r.classList.add('visible'));
+  }
 
   // Smooth scroll
   document.querySelectorAll('a[href^="#"]').forEach(a=>{
